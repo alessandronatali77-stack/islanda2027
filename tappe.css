@@ -1,0 +1,45 @@
+/* Aspetto di tutte le pagine delle tappe */
+@font-face{font-family:"League Spartan";font-weight:600 800;src:url(caratteri/league-spartan.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:400 700;src:url(caratteri/open-sans.woff2) format("woff2")}
+:root{--ink:#16150f;--blue:#2e6f8c;--ice:#e8f4f9;--sky:#cfe8ef;--sage:#dfe4cd;--sunt:#b84c0f;--paper:#f5f3ec}
+*{box-sizing:border-box;margin:0}
+body{font:400 17px/1.55 "Open Sans",system-ui,sans-serif;color:var(--ink);background:var(--ink)}
+h1,h2,.brand{font-family:"League Spartan","Open Sans",sans-serif;font-weight:800;line-height:1.05}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:3px solid #e8702a;outline-offset:3px}
+.wrap{width:min(100% - 36px,680px);margin:auto}
+
+/* Barra in alto */
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;height:50px;padding:0 18px;background:var(--ink);color:#fff}
+header a{text-decoration:none}
+.brand{color:var(--sky);font-size:19px;padding-top:3px}
+.back{color:#fff;font-size:15px;font-weight:600;padding:12px 0}
+.back:hover{text-decoration:underline}
+
+/* Foto di apertura */
+.hero{position:relative;display:flex;align-items:flex-end;min-height:min(78vh,640px);overflow:hidden;color:#fff}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(22,21,15,0) 35%,rgba(22,21,15,.85))}
+.hero .wrap{position:relative;z-index:1;padding:220px 0 40px}
+h1{overflow-wrap:break-word;font-size:clamp(46px,11vw,84px);text-shadow:0 2px 18px rgba(0,0,0,.45)}
+h1.lungo{font-size:clamp(28px,8.4vw,68px)}
+.sub{font:600 clamp(19px,3.4vw,24px)/1.3 "League Spartan",sans-serif;color:var(--sky);margin-top:12px}
+
+/* Sezioni */
+section{padding:60px 0}
+h2{font-size:clamp(32px,7vw,44px);margin-bottom:20px}
+.s1{background:var(--ice)}.s2{background:var(--sage)}.s3{background:var(--paper)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.facts li{background:#fff;border-left:6px solid var(--blue);border-radius:12px;padding:16px;font-size:19px}
+.facts b{display:block;color:var(--blue);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.list li{background:#fff;border-radius:12px;padding:15px 18px;margin-bottom:10px}
+.list b{display:block}
+.photo{display:block;width:100%;height:auto;border-radius:14px;margin-bottom:20px}
+.btn{display:block;background:var(--sunt);color:#fff;font-weight:700;text-align:center;text-decoration:none;padding:15px 20px;border-radius:10px;margin-top:12px}
+.btn:hover{background:#9c3f0a}
+.btn.alt{background:var(--ink)}
+.btn.alt:hover{background:#34322a}
+.note{font-size:14px;color:#55544c;margin-top:16px}
+footer{color:#cfcdc2;font-size:14px;padding:32px 0 40px}
+footer a{color:inherit}
+.list a{color:var(--blue)}
